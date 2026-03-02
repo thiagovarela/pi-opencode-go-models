@@ -1,0 +1,14 @@
+{
+  "name": "pi-opencode-go-models",
+  "version": "0.1.0",
+  "description": "Pi extension that adds OpenCode Go hosted models as a custom provider.",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-ai": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions/opencode-go-models.ts"]
+  }
+}

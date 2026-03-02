@@ -25,7 +25,7 @@ pi install git:github.com/<you>/pi-opencode-go-models
 Set your API key:
 
 ```bash
-export OPENCODE_API_KEY=your_key_here
+export OPENCODE_GO_API_KEY=your_key_here
 ```
 
 ## Use in Pi

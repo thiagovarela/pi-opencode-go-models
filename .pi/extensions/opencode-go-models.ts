@@ -50,7 +50,7 @@ function streamOpenCodeGo(
 export default function (pi: ExtensionAPI) {
 	pi.registerProvider("opencode-go", {
 		baseUrl: OPENCODE_GO_OPENAI_BASE_URL,
-		apiKey: "OPENCODE_API_KEY",
+		apiKey: "OPENCODE_GO_API_KEY",
 		api: "opencode-go",
 		streamSimple: streamOpenCodeGo,
 		models: [
